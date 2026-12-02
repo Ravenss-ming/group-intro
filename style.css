@@ -1,0 +1,314 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222222;
+  background: #ffffff;
+}
+
+.wrap {
+  width: 90%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+a {
+  color: #1a5f9e;
+}
+
+a:hover {
+  color: #b4562f;
+}
+
+img {
+  max-width: 100%;
+}
+
+mark {
+  background: #fff2a8;
+}
+
+small {
+  color: #777777;
+}
+
+.site-header {
+  background: #2f4f4f;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px 0;
+}
+
+.brand {
+  margin: 0;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.nav-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.nav-list li {
+  margin-left: 14px;
+}
+
+.nav-list a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.nav-list a:hover {
+  text-decoration: underline;
+}
+
+.intro {
+  padding: 28px 0 20px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.intro h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+.lead {
+  margin: 0;
+  max-width: 700px;
+}
+
+.meta {
+  margin: 12px 0 0;
+  color: #666666;
+  font-size: 14px;
+}
+
+.section {
+  padding: 30px 0;
+}
+
+.section h2 {
+  margin: 0 0 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid #dddddd;
+  font-size: 20px;
+}
+
+.section-lead {
+  margin: 0 0 16px;
+  color: #555555;
+  font-size: 15px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+th,
+td {
+  border: 1px solid #cccccc;
+  padding: 8px 10px;
+  text-align: left;
+  vertical-align: top;
+  font-size: 15px;
+  overflow-wrap: break-word;
+}
+
+th {
+  width: 150px;
+  background: #f2f2f2;
+  font-weight: bold;
+}
+
+caption {
+  caption-side: top;
+  text-align: left;
+  padding-bottom: 6px;
+  font-size: 14px;
+  color: #666666;
+}
+
+.inline-list {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.step-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.member {
+  margin-bottom: 26px;
+  padding: 16px;
+  border: 1px solid #dddddd;
+}
+
+.member h3 {
+  margin: 0 0 4px;
+  font-size: 19px;
+}
+
+.member h3 small {
+  margin-left: 8px;
+  font-size: 13px;
+  font-weight: normal;
+}
+
+.role {
+  margin: 0 0 14px;
+  font-size: 14px;
+  color: #555555;
+}
+
+.member-body {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+}
+
+.member-photo {
+  margin: 0;
+  width: 220px;
+  flex-shrink: 0;
+}
+
+.member-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #cccccc;
+}
+
+.member-photo figcaption {
+  margin-top: 5px;
+  font-size: 12px;
+  line-height: 1.4;
+  color: #777777;
+}
+
+.profile-table {
+  flex: 1;
+  min-width: 0;
+}
+
+.profile-table ul,
+.profile-table ol {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.video-cell video {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  background: #000000;
+  border: 1px solid #cccccc;
+}
+
+.video-cell video.landscape {
+  max-width: 440px;
+}
+
+.video-cell small {
+  display: block;
+  margin-top: 4px;
+}
+
+.media-box {
+  margin-bottom: 24px;
+}
+
+.media-box h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.media-box iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid #cccccc;
+}
+
+.media-box iframe.video-frame {
+  max-width: 560px;
+  aspect-ratio: 16 / 9;
+}
+
+.media-box iframe.map-frame {
+  max-width: 600px;
+  aspect-ratio: 4 / 3;
+}
+
+audio {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+}
+
+.note {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: #777777;
+}
+
+.link-list {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.link-list li {
+  margin-bottom: 6px;
+}
+
+.site-footer {
+  margin-top: 20px;
+  padding: 18px 0;
+  background: #2f4f4f;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0 0 4px;
+}
+
+.site-footer small {
+  color: #d5dede;
+}
+
+@media (max-width: 700px) {
+  .member-body {
+    display: block;
+  }
+
+  .member-photo {
+    width: 100%;
+    max-width: 260px;
+    margin-bottom: 12px;
+  }
+
+  th {
+    width: 110px;
+  }
+
+  .nav-list li {
+    margin: 0 14px 0 0;
+  }
+}
